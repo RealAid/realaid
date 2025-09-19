@@ -1,0 +1,14 @@
+{
+    "name": "RealAid Trust Token",
+    "symbol": "RTT",
+    "description":"Empowering Your Charity with Next-Generation Funding ",
+    "image":"https://raw.githubusercontent.com/RealAid/realaid/main/logo.jpeg",
+    "external_url":"https://www.realaidtoken.com/",
+    "attributes": [
+      {
+        "trait_type": "Category",
+        "value": "Utility"
+      }
+    ]
+  }
+  
